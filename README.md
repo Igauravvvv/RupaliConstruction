@@ -22,7 +22,7 @@ The Vite frontend calls tRPC procedures served through Hono. The server handles 
 
 ## Run locally
 
-Use the pnpm version specified by [package.json](package.json). Start with [.env.example](.env.example) and use an isolated development database and storage account for backend workflows.
+Use pnpm with the checked-in [lockfile](pnpm-lock.yaml). Start with [.env.example](.env.example) and use an isolated development database and storage account for backend workflows.
 
 ~~~sh
 pnpm install

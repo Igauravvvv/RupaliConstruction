@@ -4,6 +4,8 @@
 
 I built and launched this site as the sole developer. A homeowner can browse completed work, compare material specifications and estimate a construction budget before asking for a quote.
 
+![Rupali Construction project homepage](https://raw.githubusercontent.com/Igauravvvv/Igauravvvv/main/rupaliconstruction.png)
+
 ## How the estimate works
 
 The estimator combines plot area, floor count, location, foundation and material choices. To explore a trade-off, keep the plot and location fixed, change one specification and compare the resulting budgets. The estimate is a planning aid. A final quotation still depends on the actual scope of work.
